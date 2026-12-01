@@ -470,7 +470,7 @@ function measure(){full=pi.scrollHeight}
 function upd(){
   ticking=false;
   var r=mw.getBoundingClientRect(),span=mw.offsetHeight-innerHeight;
-  var p=reduce?1:Math.min(1,Math.max(0,(-r.top-span*.08)/(span*.95)));
+  var p=reduce?1:Math.min(1,Math.max(0,(-r.top)/(span*.9)));
   p=p*p*(3-2*p);
   pp.style.height=Math.round(full*p)+'px';
 }
